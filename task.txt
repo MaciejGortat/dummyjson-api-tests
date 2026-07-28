@@ -1,0 +1,28 @@
+Home Assignment
+Senior QA Engineer – UI & API Automation
+With this assignment, we’d like to evaluate how you approach the creation and implementation of automated API tests, as well as UI tests for a web application.
+
+API tests
+Choose one or more endpoints provided by https://dummyjson.com and write automated API tests that will demonstrate your approach to the following aspects of API testing:
+Validating the correct expected response
+Validating data types and constraints
+Error handling (e.g. non-existent ID, invalid input)
+Boundary or edge cases (e.g. delayed or empty responses)
+You can mock API responses if you find it practical.
+
+UI tests
+choose a website to test (e.g., an online clothing store, or a food delivery service)
+create test cases that cover the core functionality of the selected website (e.g. adding items to the shopping cart, placing an order, validating the checkout process etc.)
+it is not necessary to test external integrations (e.g. payment gateways, shopify etc.); however, you may include waiting times for key API calls (fetching product lists, calculating the total price of items in the cart etc.)
+
+Tech stack
+For your tech stack, please choose one of the following:
+For the API part:
+JavaScript / TypeScript with Playwright, or
+Python with pytest + requests
+
+For the UI part:
+JavaScript/TypeScript with Playwright (preferred) or Cypress, or
+Python with Playwright
+Please provide your solution for both parts in the form of a link to a git repository or as a ZIP archive. Make sure to include a README file with instructions on how to run your tests. A short explanation of your test strategy would also be nice.
+We look forward to reviewing your work! Good luck :)

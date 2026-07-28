@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=83.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dummyjson-api-tests"
+version = "1.0.0"
+readme = "README.md"
+dependencies = [
+    "pytest>=9.1.1",
+    "requests>=2.34.2",
+    "pydantic>=2.13.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"
+log_cli = false
+log_cli_level = "INFO"
